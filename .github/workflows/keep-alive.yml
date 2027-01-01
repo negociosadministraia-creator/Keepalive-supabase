@@ -1,3 +1,4 @@
+# actualizado 01-01-2027 - keep alive 
 name: Keep Supabase alive
 on:
   schedule:
