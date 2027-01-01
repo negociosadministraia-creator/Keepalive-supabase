@@ -1,5 +1,5 @@
 # actualizado 01-01-2027 - keep alive 
-name: Keep Supabase alive
+name: Keep AdministraIA alive
 on:
   schedule:
     - cron: '17 6 * * *'
@@ -8,7 +8,7 @@ jobs:
   ping:
     runs-on: ubuntu-latest
     steps:
-      - name: Ping Supabase
+      - name: Ping AdministraIA
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
